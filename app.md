@@ -29,3 +29,10 @@ logo: https://ts4.tc.mm.bing.net/th/id/ODF.ytgfeSURamIxStoRL-3p_w?w=32&h=32&qlt=
 size: 3.08MB
 intro: 干净卸载、强制删除
 app: https://geekuninstaller.com/geek.7z
+
+name: DirectX Repair
+logo: https://ts3.tc.mm.bing.net/th/id/ODF.m_yf92B2iSJMB0-36itm1Q?w=32&h=32&qlt=91&pcl=fffffa&o=6&pid=1.2
+size: 116.9MB
+intro: DirectX修复工具增强版
+run: \DirectX_Repair(Enhanced_Edition)\DirectX Repair.exe
+app: https://zip3.webgetstore.com/7dc72804b9cabd602fc9d61c2d360934/6b0a53f6/2025/03/20/8cb23b9bad405b5ddfdd763259b81e87.7z?fn=DirectX_Repair(Enhanced_Edition).7z
